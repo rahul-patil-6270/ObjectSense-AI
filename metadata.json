@@ -1,0 +1,8 @@
+{
+  "name": "ObjectSense AI",
+  "description": "An AI-powered object analyzer that provides scientific explanations, engineering roadmaps, and educational summaries from a single image scan.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
